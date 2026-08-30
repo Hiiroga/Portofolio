@@ -90,7 +90,7 @@ export default function Contact() {
               type="submit"
               whileHover={{ scale: 1.02 }}
               whileTap={{ scale: 0.98 }}
-              className="w-full py-3.5 rounded-full bg-accent text-black font-semibold text-sm hover:shadow-[0_0_30px_rgba(250,204,21,0.3)] transition-all duration-300"
+              className="w-full py-3.5 rounded-full bg-accent text-black font-semibold text-sm hover:shadow-[0_0_30px_rgba(230,168,23,0.3)] transition-all duration-300"
             >
               {submitted ? '✓ Message Sent!' : 'Send Message'}
             </motion.button>
@@ -101,7 +101,7 @@ export default function Contact() {
             <div>
               <h3 className="font-display text-2xl font-bold text-white mb-4">Let's Connect</h3>
               <p className="text-body leading-relaxed mb-8">
-                Whether you have a game idea, need a programmer for your team, or just want to chat about game dev — I'd love to hear from you.
+                Whether you have a game idea, need a programmer for your team, or just want to chat about game dev, I'd love to hear from you.
               </p>
               <div className="space-y-4 mb-8">
                 <div className="flex items-center gap-3 text-body">

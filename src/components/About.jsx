@@ -25,7 +25,7 @@ export default function About() {
         <motion.div ref={ref} initial={{ opacity: 0, y: 30 }} animate={inView ? { opacity: 1, y: 0 } : {}} transition={{ duration: 0.6 }} className="text-center mb-16">
           <span className="text-accent text-sm font-medium uppercase tracking-widest">Background</span>
           <h2 className="font-display text-4xl lg:text-5xl font-bold text-white mt-3 mb-4">About & CV</h2>
-          <p className="text-body text-lg max-w-2xl mx-auto">My journey into game development — from hobbyist to enthusiast.</p>
+          <p className="text-body text-lg max-w-2xl mx-auto">My journey into game development, from hobbyist to enthusiast.</p>
         </motion.div>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start" id="cv">
@@ -38,7 +38,7 @@ export default function About() {
                 <span className="text-white"> create</span> them. What started as tinkering with game engines became a deep commitment to mastering the craft of interactive entertainment.
               </p>
               <p>
-                My focus lies in <span className="text-white">gameplay programming</span> and <span className="text-white">systems design</span> — building the core mechanics that make games feel satisfying and responsive. I believe great gameplay emerges from well-architected systems.
+                My focus lies in <span className="text-white">gameplay programming</span> and <span className="text-white">systems design</span>, building the core mechanics that make games feel satisfying and responsive. I believe great gameplay emerges from well-architected systems.
               </p>
               <p>
                 Beyond code, I'm passionate about <span className="text-white">game jams</span>, contributing to open-source projects, and mentoring aspiring developers. I'm always looking for the next challenge that pushes my creative and technical boundaries.
@@ -51,7 +51,7 @@ export default function About() {
               download="CV_ATS_YUDHSITIRA_MAULANA_SAMARATUNGGA.pdf"
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
-              className="inline-flex items-center gap-3 mt-8 px-8 py-4 rounded-full bg-accent text-black font-semibold text-sm hover:shadow-[0_0_30px_rgba(250,204,21,0.3)] transition-all duration-300"
+              className="inline-flex items-center gap-3 mt-8 px-8 py-4 rounded-full bg-accent text-black font-semibold text-sm hover:shadow-[0_0_30px_rgba(230,168,23,0.3)] transition-all duration-300"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
               Download Full CV (PDF)

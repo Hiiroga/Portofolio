@@ -21,7 +21,7 @@ const games = [
     roles: ['Lead Developer', 'Full Stack Developer'],
     itchUrl: null ,
     sourceUrl: 'https://github.com/Hiiroga/FPS-Prototype-Unreal-Engine',
-    color: '#2a0686',
+    color: '#b45309',
   },
   {
     title: 'Tower Bloxx',
@@ -31,7 +31,7 @@ const games = [
     roles: ['Systems Design', 'Physics Programming', 'UI Programming'],
     itchUrl: null,
     sourceUrl: 'https://github.com/Hiiroga/Tower-Bloxx',
-    color: '#8b5cf6',
+    color: '#0f766e',
   },
   {
     title: 'Beyond the Sound and Sight',
@@ -41,7 +41,7 @@ const games = [
     roles: ['Puzzle Design', 'Puzzle Implementation', 'Gameplay Programming'],
     itchUrl: 'https://hiiroga.itch.io/beyond-the-sound-and-sight',
     sourceUrl: 'https://github.com/Hiiroga/Beyond-the-Sound-and-Sight',
-    color: '#06b6d4',
+    color: '#9f1239',
   },
   {
     title: 'BeatRot',
@@ -61,7 +61,7 @@ const games = [
     roles: ['Lead Developer', 'Full Stack Developer'],
     itchUrl: null ,
     sourceUrl: 'https://github.com/Hiiroga/Heroes-Rising',
-    color: '#2a0686',
+    color: '#b45309',
   },
 ]
 
@@ -127,7 +127,7 @@ function GameCard({ game, index }) {
         {/* Action buttons */}
         <div className="flex gap-3">
           {game.itchUrl && (
-            <a href={game.itchUrl} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-300 bg-accent/10 text-accent border border-accent/20 hover:bg-accent/20 hover:shadow-[0_0_20px_rgba(250,204,21,0.1)] ${game.sourceUrl ? 'flex-1' : 'w-full'}`}>
+            <a href={game.itchUrl} target="_blank" rel="noopener noreferrer" className={`inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-sm font-medium transition-all duration-300 bg-accent/10 text-accent border border-accent/20 hover:bg-accent/20 hover:shadow-[0_0_20px_rgba(230,168,23,0.1)] ${game.sourceUrl ? 'flex-1' : 'w-full'}`}>
               <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z"/><path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
               Play on Itch.io
             </a>
@@ -157,7 +157,7 @@ export default function GameShowcase() {
         <motion.div ref={ref} initial={{opacity:0,y:30}} animate={inView?{opacity:1,y:0}:{}} transition={{duration:0.6}} className="text-center mb-16">
           <span className="text-accent text-sm font-medium uppercase tracking-widest">Portfolio</span>
           <h2 className="font-display text-4xl lg:text-5xl font-bold text-white mt-3 mb-4">Game Showcase</h2>
-          <p className="text-body text-lg max-w-2xl mx-auto">A selection of games I've built — from fast-paced action to cozy sims. Each one pushed my skills further.</p>
+          <p className="text-body text-lg max-w-2xl mx-auto">A selection of games I've built, from fast-paced action to cozy sims. Each one pushed my skills further.</p>
         </motion.div>
         <div className="grid md:grid-cols-2 gap-6 lg:gap-8">
           {games.map((game, i) => (
